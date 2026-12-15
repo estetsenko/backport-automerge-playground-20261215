@@ -12,5 +12,3 @@ permissions:
 jobs:
   backport:
     uses: Netcracker/qubership-core-infra/.github/workflows/generic-backport.yaml@feat/generic-backport
-    with:
-      auto-merge: true
